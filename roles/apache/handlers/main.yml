@@ -1,0 +1,5 @@
+---
+- name: restart web server
+  service:
+    name: "{{ (ansible_os_family == 'RedHat') | ternary(web_service_redhat, web_service_debian) }}"
+    state: restarted

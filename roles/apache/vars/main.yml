@@ -1,0 +1,7 @@
+---
+web_package_redhat: httpd
+web_service_redhat: httpd
+web_package_debian: apache2
+web_service_debian: apache2
+web_root: /var/www/html
+custom_message: "Welcome to Web Server deployed by Ansible Role!"
